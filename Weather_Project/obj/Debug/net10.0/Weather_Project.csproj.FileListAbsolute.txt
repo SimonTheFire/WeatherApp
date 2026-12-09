@@ -17,3 +17,4 @@ C:\Users\simon\Desktop\C#\WeatherApp\Weather_Project\bin\Debug\net10.0\es\DotEnv
 C:\Users\simon\Desktop\C#\WeatherApp\Weather_Project\obj\Debug\net10.0\Weather_Project.csproj.AssemblyReference.cache
 C:\Users\simon\Desktop\C#\WeatherApp\Weather_Project\obj\Debug\net10.0\Weather_.C546888C.Up2Date
 C:\Users\simon\Desktop\C#\WeatherApp\Weather_Project\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\simon\Desktop\C#\WeatherApp\weather_project\obj\Debug\net10.0\Weather_Project.sourcelink.json
